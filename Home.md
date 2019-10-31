@@ -2,7 +2,7 @@
 
 ### Safe machine learning
 
-As machine learning makes its way into our lives, it is increasingly important to ensure that machine learning applications are trustworthy. There are many facets to this challenge, ranging from a better theoretical understanding of learning algorithms to interpretable models and methods for monitoring and control. We believe that formal verification can play a useful role in the development of trustworthy machine learning, both to prevent implementation errors of algorithms that are statistical in nature and notoriously hard to get right, but also as a building block for accountable machine learning. 
+As machine learning makes its way into our lives, it is increasingly important to ensure that machine learning applications are [trustworthy](https://icml.cc/Conferences/2019/ScheduleMultitrack?event=4339). There are many facets to this challenge, ranging from a better theoretical understanding of learning algorithms to interpretable models and methods for monitoring and control. We believe that formal verification can play a useful role in the development of trustworthy machine learning, both to prevent implementation errors of algorithms that are statistical in nature and notoriously hard to get right, but also as a building block for accountable machine learning. 
 
 ### Education
 
