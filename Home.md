@@ -1,10 +1,10 @@
 # Motivation
 
-## Safe machine learning
+### Safe machine learning
 
-## Education
+### Education
 
-## Mechanized mathematics
+### Mechanized mathematics
 
 # Authors
 * [Jean-Baptiste Tristan](https://jtristan.github.io/) (Lead)
