@@ -2,9 +2,15 @@
 
 ### Safe machine learning
 
+As machine learning makes its way into our lives, it is increasingly important to ensure that machine learning applications are trustworthy. There are many facets to this challenge, ranging from a better theoretical understanding of learning algorithms to interpretable models and methods for monitoring and control. We believe that formal verification can play a useful role in the development of trustworthy machine learning, both to prevent implementation errors of algorithms that are statistical in nature and notoriously hard to get right, but also as a building block for accountable machine learning. 
+
 ### Education
 
+Proving that decision stumps are PAC learnable is a basic result of learning theory and is often one of the first generalization bound that students are introduced to. We have written the proof in such a way that a student who wants to understand all its details of the proof can follow using the proof assistant. 
+
 ### Mechanized mathematics
+
+Finally, we believe and hope that proof assistant will play a role in [the future of mathematics](https://www.youtube.com/watch?v=Dp-mQ3HxgDE). From that perspective, our proof is the first step toward a more complete formalization of uniform convergence results (which are at the heart of learning theory) and a simple benchmark for what can be accomplished with the [Lean](https://leanprover.github.io/) theorem prover and the associated [math](https://github.com/leanprover-community/mathlib).
 
 # Authors
 * [Jean-Baptiste Tristan](https://jtristan.github.io/) (Lead)
