@@ -19,6 +19,8 @@ Finally, we believe and hope that proof assistant will play a role in [the futur
 
 # Publications
 
+[Arxiv](https://arxiv.org/abs/1911.00385)
+
 # The proof
 
 The proof is split between two directories. In directory [lib](https://github.com/jtristan/stump-learnable/tree/master/src/lib) you will find generic lemmas about probability theory, vectors, etc. In directory [stump](https://github.com/jtristan/stump-learnable/tree/master/src/stump) you will find the definition of the machine learning algorithm to lean decision stumps and the proof that it is probably approximately correct. 
